@@ -27,3 +27,6 @@ This project demonstrates how GitOps can be used to automate Kubernetes deployme
 - Demonstrate GitOps deployment strategy
 - Manage Kubernetes applications declaratively
 - Automate continuous delivery workflows
+## Architecture
+
+[View GitOps Architecture Diagram](./architecture.md)
